@@ -9,7 +9,7 @@
   "dns": {
     "servers": [
       {
-        "address": "https://8.8.8.8/dns-query",
+        "address": "https:\/\/8.8.8.8\/dns-query",
         "tag": "remote-dns"
       }
     ],
@@ -53,7 +53,7 @@
       "settings": {
         "servers": [
           {
-            "address": "188.114.99.0",
+            "address": "162.159.132.31",
             "port": 443,
             "password": "@BTH!KA29xpXVsMXfxEc"
           }
@@ -63,14 +63,14 @@
         "network": "ws",
         "wsSettings": {
           "host": "k35wcrtbo0wih-eqji.pages.dev",
-          "path": "/tr/nrqS5EfgOQB3cKELK6?ed=2560"
+          "path": "\/tr\/nrqS5EfgOQB3cKELK6?ed=2560"
         },
         "security": "tls",
         "tlsSettings": {
           "serverName": "K35WCRtbo0WIH-eqjI.PAgES.dev",
           "fingerprint": "chrome",
           "alpn": [
-            "http/1.1"
+            "http\/1.1"
           ]
         },
         "sockopt": {
